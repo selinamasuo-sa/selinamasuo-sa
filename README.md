@@ -21,9 +21,6 @@ My name is Selinam (Seli) Asuo! I am a second year student at Drexel majoring in
 <br>
 
 📫 You can reach me at [selinamasuo.sa@gmail.com](mailto:selinamasuo.sa@gmail.com) or [sa4264@drexel.edu](mailto:sa4264@drexel.edu). My other socials are below:
-
-<br>
-
 LinkedIn: [linkedin.com/in/selinam-asuo](https://www.linkedin.com/in/selinam-asuo/) <br>
 Instagram: [instagram.com/selinamasuo.sa](https://www.instagram.com/selinamasuo.sa/)
 
